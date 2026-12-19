@@ -40,13 +40,13 @@ Mobile app to explore cities and check the weather before a trip.
 **[Azure AI Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/CauReis-2828/18FFABCF93BBB54)**<br>
 <sub>Microsoft Certified · Nov 2026</sub>
 
-**AI Agent Development - AI-103**<br>
+**[AI Agent Development - AI-103](https://www.sp.senai.br/consulta-certificado?qrcode=11526295739/15999061)**<br>
 <sub>Course at SENAI · Oct 2026</sub>
 
-**Generative AI Application Development with Google Antigravity**<br>
+**[Generative AI Application Development with Google Antigravity](https://www.sp.senai.br/consulta-certificado?qrcode=11526118553/15755349)**<br>
 <sub>Course at SENAI · Jul 2026</sub>
 
-**Oracle Programming - Java Foundations**<br>
+**[Oracle Programming - Java Foundations](https://www.sp.senai.br/consulta-certificado?qrcode=11525110648/15041000)**<br>
 <sub>Course at SENAI · Jul 2025</sub>
 
 **Technical Degree, Systems Development**<br>
