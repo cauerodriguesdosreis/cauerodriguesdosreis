@@ -4,8 +4,8 @@ Junior software engineer in São Paulo. I work with **Java and Spring Boot** on 
 
 ### Building now
 
-**WhatsApp AI Agent for Lead Qualification**<br>
-<sub>In testing · private repo</sub>
+**[WhatsApp AI Agent for Lead Qualification](https://github.com/cauerodriguesdosreis/agente-corretora-branca)**<br>
+<sub>In testing · public code</sub>
 
 Answers a real-estate broker's leads and guides them to a credit analysis or a visit.
 
