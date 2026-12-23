@@ -11,7 +11,7 @@ Answers a real-estate broker's leads and guides them to a credit analysis or a v
 
 Rules outside the LLM block price and credit talk, and sensitive cases go to the broker.
 
-Checked with automated tests and 35 conversation evals.
+Checked with automated tests and 44 conversation evals.
 
 <sub>Python · FastAPI · PostgreSQL · tool calling · pytest · GitHub Actions · Claude Code</sub>
 
